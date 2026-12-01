@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MAV Conversions Brochure</title>
+<!-- Sent to customers as a text/email link. Deliberately NOT linked from the
+     site, not in sitemap.xml, and kept out of search results. Same copy as the
+     PDF (MAV/Documents/Brochure); change both together. -->
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Custom Ford F-450 and F-550 super single conversions, built start to finish in our own San Diego County shop in six to eight weeks.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MAV Conversions: The super single, built right and built fast">
+<meta property="og:description" content="Summit and Apex super single builds, Beast brakes standard, built in six to eight weeks.">
+<meta property="og:image" content="https://mavconversions.com/media/brochure/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://mavconversions.com/brochure">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0d10">
+<link rel="icon" type="image/svg+xml" href="media/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="media/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #0b0d10;
+    --paper: #ffffff;
+    --paper-2: #f4f5f7;
+    --muted: #5d6470;
+    --muted-d: #9aa1ab;
+    --line: #e3e6ea;
+    --accent: #ff6b35;
+    --accent-ink: #c2410c;
+    --gut: max(20px, env(safe-area-inset-left, 0px));
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 16px; line-height: 1.55; }
+  img { max-width: 100%; display: block; }
+  a { color: inherit; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding-left: var(--gut); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+  .kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); margin: 0 0 8px; }
+  h1, h2, h3 { margin: 0; letter-spacing: -0.02em; text-wrap: balance; }
+  h2 { font-size: clamp(26px, 6vw, 38px); line-height: 1.1; font-weight: 800; }
+  section { padding-block: 44px; }
+  .muted { color: var(--muted); }
+  .dark { background: var(--ink); color: #fff; }
+
+  /* ---------- cover ---------- */
+  .cover { padding-top: max(22px, env(safe-area-inset-top, 0px)); padding-bottom: 0; }
+  .cover-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .cover-top img { width: 64px; }
+  .cover-top a { font-size: 14px; font-weight: 700; text-decoration: none; border: 1px solid rgba(255,255,255,0.3); border-radius: 8px; padding: 8px 12px; white-space: nowrap; }
+  .cover-text { padding-block: 26px 18px; }
+  .cover h1 { font-size: clamp(34px, 8.6vw, 60px); line-height: 1.02; font-weight: 800; margin-bottom: 12px; }
+  .cover .lede { font-size: clamp(16px, 2.2vw, 19px); color: #d6d9de; margin: 0; max-width: 40em; }
+  .cover-photo { background: #2b2c2e; }
+  .cover-photo img { width: 100%; max-width: 1400px; margin: 0 auto; aspect-ratio: 2 / 1; object-fit: cover; object-position: center bottom; }
+  .stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px 12px; padding-block: 22px 26px; }
+  .stat b { display: block; font-size: clamp(28px, 6vw, 38px); font-weight: 800; letter-spacing: -0.02em; line-height: 1.05; }
+  .stat b sup { font-size: 0.45em; color: var(--accent); }
+  .stat span { display: block; font-size: 11px; color: var(--muted-d); text-transform: uppercase; letter-spacing: 0.1em; font-weight: 600; margin-top: 4px; }
+
+  /* ---------- why ---------- */
+  .reasons { display: grid; grid-template-columns: 1fr; gap: 22px; margin-top: 22px; }
+  .reason { border-top: 3px solid var(--ink); padding-top: 12px; }
+  .reason h3 { font-size: 19px; font-weight: 800; display: flex; gap: 10px; align-items: baseline; margin-bottom: 6px; }
+  .reason h3 .n { color: var(--accent); font-size: 15px; }
+  .reason p { margin: 0; }
+  .foot { font-size: 13px; color: var(--muted); margin: 22px 0 0; }
+
+  /* ---------- lineup ---------- */
+  .lineup { display: grid; grid-template-columns: 1fr; gap: 40px; margin-top: 26px; }
+  .model img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 10px; background: var(--paper-2); }
+  .model .name { display: flex; align-items: baseline; justify-content: space-between; margin: 14px 0 2px; }
+  .model .name h3 { font-size: 32px; font-weight: 800; }
+  .model .tire { font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent-ink); }
+  .model .desc { margin: 0 0 12px; color: var(--muted); }
+  .figs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-bottom: 14px; }
+  .figs div { background: var(--paper-2); border-radius: 8px; padding: 8px 8px 7px; min-width: 0; }
+  .figs b { display: block; font-size: clamp(15px, 4.2vw, 19px); font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; }
+  .figs span { display: block; font-size: 10px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; font-weight: 600; margin-top: 2px; }
+  .feat { margin: 0 0 16px; padding: 0; list-style: none; font-size: 15px; }
+  .feat li { position: relative; padding-left: 16px; margin: 0 0 6px; }
+  .feat li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 6px; height: 6px; background: var(--accent); border-radius: 1px; }
+  .price { border-top: 1px solid var(--line); padding-top: 12px; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px; }
+  .price .from { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+  .price .amt { font-size: 32px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; }
+  .price .what { font-size: 13px; color: var(--muted); }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; padding: 0 20px; border-radius: 8px; background: var(--accent); color: #fff; font-weight: 700; font-size: 15px; text-decoration: none; letter-spacing: 0.02em; }
+  .btn.ghost { background: transparent; border: 1px solid currentColor; }
+  .f550 { margin-top: 36px; border-radius: 10px; padding: 20px; }
+  .f550 h3 { font-size: 22px; font-weight: 800; color: var(--accent); margin-bottom: 6px; }
+  .f550 p { margin: 0; color: #d6d9de; }
+
+  /* ---------- details ---------- */
+  .details { display: grid; grid-template-columns: 1fr; gap: 30px; margin-top: 24px; }
+  .detail img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; background: var(--paper-2); margin-bottom: 12px; }
+  .detail .std { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent-ink); }
+  .detail h3 { font-size: 20px; font-weight: 800; margin: 2px 0 6px; }
+  .detail p { margin: 0; }
+
+  .steps, .service { display: grid; grid-template-columns: 1fr; gap: 18px; margin-top: 22px; }
+  .step { display: grid; grid-template-columns: 48px 1fr; gap: 0 10px; }
+  .step .n { font-size: 26px; font-weight: 800; color: var(--accent); line-height: 1.1; grid-row: span 2; }
+  .step h3 { font-size: 18px; font-weight: 800; }
+  .step p { margin: 2px 0 0; }
+  .svc { background: var(--paper-2); border-radius: 10px; padding: 16px 18px; }
+  .svc b { display: block; font-size: 17px; margin-bottom: 2px; }
+
+  /* ---------- contact ---------- */
+  .cta { text-align: left; padding-bottom: max(44px, env(safe-area-inset-bottom, 0px)); }
+  .cta h2 { color: #fff; margin-bottom: 8px; }
+  .cta p { color: #c9cdd3; margin: 0 0 20px; }
+  .cta-btns { display: flex; flex-wrap: wrap; gap: 10px; }
+  .cta .addr { margin-top: 26px; font-size: 14px; color: var(--muted-d); line-height: 1.6; }
+  .cta .addr a { color: #fff; }
+
+  @media (min-width: 720px) {
+    section { padding-block: 64px; }
+    .stats { grid-template-columns: repeat(4, 1fr); }
+    .reasons { grid-template-columns: 1fr 1fr; gap: 26px 40px; }
+    .lineup { grid-template-columns: 1fr 1fr; gap: 36px; }
+    .details { grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .steps { grid-template-columns: repeat(4, 1fr); gap: 24px; }
+    .step { display: block; }
+    .service { grid-template-columns: repeat(3, 1fr); }
+    .f550 { display: flex; gap: 24px; align-items: center; padding: 22px 26px; }
+    .f550 h3 { white-space: nowrap; margin: 0; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ COVER ============ -->
+<header class="dark cover">
+  <div class="wrap">
+    <div class="cover-top">
+      <img src="media/logo-white.png" alt="MAV Conversions">
+      <a href="tel:+17606912588">(760) 691-2588</a>
+    </div>
+    <div class="cover-text">
+      <p class="kicker">Ford F-450 &amp; F-550 Super Single Conversions</p>
+      <h1>The super single, built right and built fast.</h1>
+      <p class="lede">Built start to finish in our own San Diego County shop, by people who answer the phone.</p>
+    </div>
+  </div>
+  <div class="cover-photo"><img src="media/hero-4.jpg" alt="A white MAV Apex super single F-450"></div>
+  <div class="wrap stats">
+    <div class="stat"><b>1994</b><span>In business since</span></div>
+    <div class="stat"><b>6&ndash;8<sup>*</sup></b><span>Week build</span></div>
+    <div class="stat"><b>16,000</b><span>Sq ft facility</span></div>
+    <div class="stat"><b>100%</b><span>Built in house</span></div>
+  </div>
+</header>
+
+<!-- ============ WHY MAV ============ -->
+<section>
+  <div class="wrap">
+    <p class="kicker">Why MAV</p>
+    <h2>What you get when you build with us</h2>
+    <div class="reasons">
+      <div class="reason"><h3><span class="n">01</span> Customer service that shows up</h3><p>In this industry the horror stories are about service: missed dates, unreturned calls, nobody to talk to once the deposit clears. With us you deal directly with the people building your truck, from the first quote to the day you drive it home.</p></div>
+      <div class="reason"><h3><span class="n">02</span> In business since 1994</h3><p>More than thirty years of taking care of customers. When you need us after the sale, we will still be here, and every conversion is backed by our 24-month / 24,000-mile warranty.</p></div>
+      <div class="reason"><h3><span class="n">03</span> Weeks, not months</h3><p>Many builders quote six months to a year. We build in six to eight weeks once your truck arrives at our shop.*</p></div>
+      <div class="reason"><h3><span class="n">04</span> Beast brakes on every truck</h3><p>The Beast big-brake kit goes on front and rear, standard. It is not an option, because a truck this size, on tires this tall, with a trailer behind it, is only as safe as the thing that stops it.</p></div>
+      <div class="reason"><h3><span class="n">05</span> Rear wheels that match the front</h3><p>Many conversions flip the rear wheels inside out to make them fit. We fit custom rear hubs, so the rear wheels face out exactly like the fronts, the way the truck should look.</p></div>
+      <div class="reason"><h3><span class="n">06</span> Built by us, start to finish</h3><p>We are not a broker and we do not farm the work out. Suspension, steering, brakes, bodywork and paint are all done in our own facility, and every truck is road tested by us before it leaves.</p></div>
+    </div>
+    <p class="foot">*Build time starts when your truck arrives at our shop. Total lead time also depends on Ford&rsquo;s availability of your trim and color.</p>
+  </div>
+</section>
+
+<!-- ============ LINEUP ============ -->
+<section style="background: var(--paper-2)">
+  <div class="wrap">
+    <p class="kicker">Summit &amp; Apex</p>
+    <h2>Two builds. One standard.</h2>
+    <p class="muted" style="margin: 10px 0 0; max-width: 44em">Both start from a new 2027 Ford F-450 Lariat crew cab. We take the four rear wheels down to two, widen the front to match so it tracks square, and build the whole truck around it.</p>
+    <div class="lineup">
+      <div class="model">
+        <img src="media/summit.jpg" alt="Black MAV Summit" loading="lazy">
+        <div class="name"><h3>Summit</h3><span class="tire">41&Prime; tires</span></div>
+        <p class="desc">The tow package, built to put a boat where the ramp runs out.</p>
+        <div class="figs">
+          <div style="background:#fff"><b>41&Prime;</b><span>Tires</span></div>
+          <div style="background:#fff"><b>2&Prime;</b><span>Lift</span></div>
+          <div style="background:#fff"><b>33,000</b><span>Tow, lb&dagger;</span></div>
+          <div style="background:#fff"><b>3,870</b><span>Payload, lb</span></div>
+        </div>
+        <ul class="feat">
+          <li>LiquidSpring smart hydraulic suspension, 2&Prime; front and rear, plus sway bar</li>
+          <li>Beast big-brake kit, front and rear</li>
+          <li>41&Prime; Goodyear G275 on 20&times;11 two-piece military grade wheels, 8,000 lb rated</li>
+          <li>HD powder-coated bumpers, front radiator skid</li>
+          <li>WARN 16.5-Sti winch, Baja Designs LED lighting</li>
+          <li>Wide-body fender flares painted to body, spray-in bed liner, AMP XL power running boards</li>
+          <li>Chrome delete, TRU-SPEED calibration, alignment</li>
+        </ul>
+        <div class="price">
+          <div><div class="from">Starts at</div><div class="amt">$183,300</div><div class="what">New 2027 Ford F-450 Lariat chassis, plus sales tax, title &amp; license</div></div>
+          <a class="btn" href="build.html">Build yours</a>
+        </div>
+      </div>
+      <div class="model">
+        <img src="media/apex.jpg" alt="White MAV Apex" loading="lazy">
+        <div class="name"><h3>Apex</h3><span class="tire">44&Prime; tires</span></div>
+        <p class="desc">Everything the Summit is, standing taller, with big-bore steering.</p>
+        <div class="figs">
+          <div style="background:#fff"><b>44&Prime;</b><span>Tires</span></div>
+          <div style="background:#fff"><b>4&Prime;</b><span>Lift</span></div>
+          <div style="background:#fff"><b>33,000</b><span>Tow, lb&dagger;</span></div>
+          <div style="background:#fff"><b>3,830</b><span>Payload, lb</span></div>
+        </div>
+        <ul class="feat">
+          <li>LiquidSpring smart hydraulic suspension, 4&Prime; front and rear, plus sway bar</li>
+          <li>PSC Big Bore XD hydro-assist steering</li>
+          <li>Beast big-brake kit, front and rear</li>
+          <li>44&Prime; Goodyear G275 on 20&times;11 two-piece military grade wheels, 8,000 lb rated</li>
+          <li>HD powder-coated bumpers, front radiator skid</li>
+          <li>WARN 16.5-Sti winch, Baja Designs LED lighting</li>
+          <li>Wide-body fender flares painted to body, spray-in bed liner, AMP XL power running boards</li>
+          <li>Chrome delete, TRU-SPEED calibration, alignment</li>
+        </ul>
+        <div class="price">
+          <div><div class="from">Starts at</div><div class="amt">$199,300</div><div class="what">New 2027 Ford F-450 Lariat chassis, plus sales tax, title &amp; license</div></div>
+          <a class="btn" href="build.html">Build yours</a>
+        </div>
+      </div>
+    </div>
+    <div class="dark f550">
+      <h3>Also on the F-550</h3>
+      <p>Both builds come on an F-550 cab chassis as well: Summit on 41&Prime; tires, Apex on 44&Prime;, with the same LiquidSpring suspension and the same Beast brakes. Ask us for F-550 pricing.</p>
+    </div>
+    <p class="foot">&dagger;Max tow is Ford&rsquo;s gooseneck rating for the chassis. Payload is the practical limit: a heavy trailer&rsquo;s pin weight reaches it first. GVWR is 14,000 lb on both builds. Both include the MAV Badge and Appearance Package.</p>
+  </div>
+</section>
+
+<!-- ============ DETAILS ============ -->
+<section>
+  <div class="wrap">
+    <p class="kicker">Standard on every MAV</p>
+    <h2>The details other builders skip.</h2>
+    <div class="details">
+      <div class="detail">
+        <img src="media/brakes-front.jpg" alt="Red Beast brake caliper" loading="lazy">
+        <span class="std">Standard, front and rear</span>
+        <h3>Beast big-brake kit</h3>
+        <p>On every truck we build, never an upgrade. We had a finished truck independently tested, and every stop came in comfortably inside the federal limit.</p>
+      </div>
+      <div class="detail">
+        <img src="media/brochure/wheel.jpg" alt="MAV wheel and hub" loading="lazy">
+        <span class="std">Standard</span>
+        <h3>Custom rear hubs</h3>
+        <p>The rear wheels mount face-out, just like the fronts, instead of flipped inside out. It looks the way a super single should, on two-piece military grade wheels rated at 8,000 lb.</p>
+      </div>
+      <div class="detail">
+        <img src="media/brochure/interior.jpg" alt="Super Duty cabin" loading="lazy">
+        <span class="std">Measured, not claimed</span>
+        <h3>As quiet as a half-ton</h3>
+        <p>At 70 mph a Summit read about 72 dB inside the cab. A Toyota Tundra SR5 on ordinary 29&Prime; tires, same meter, same speed, came in within a decibel of it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS + SERVICE ============ -->
+<section style="background: var(--paper-2)">
+  <div class="wrap">
+    <p class="kicker">How it works</p>
+    <h2>From order to your driveway</h2>
+    <div class="steps">
+      <div class="step"><div class="n">01</div><h3>Spec it</h3><p>We size the build to what you tow and where you take it. You get a written quote the same week.</p></div>
+      <div class="step"><div class="n">02</div><h3>Reserve</h3><p>A 30% deposit on the conversion only starts the search for your truck through our commercial Ford dealer partners.</p></div>
+      <div class="step"><div class="n">03</div><h3>Build</h3><p>You pay for the truck when it reaches our shop, and the build starts. You get photos as it comes together.</p></div>
+      <div class="step"><div class="n">04</div><h3>Delivery</h3><p>Final quality check and road test, then pick it up in Escondido or have it delivered to your door, anywhere in the country.</p></div>
+    </div>
+    <div class="service">
+      <div class="svc" style="background:#fff"><b>One team, start to finish</b>The people who quote your truck are the people who build it. No middleman, no runaround.</div>
+      <div class="svc" style="background:#fff"><b>You always know where it stands</b>Photos through the build and a straight answer every time you call.</div>
+      <div class="svc" style="background:#fff"><b>We stand behind it</b>24-month / 24,000-mile warranty, from a company in business since 1994.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="dark cta">
+  <div class="wrap">
+    <h2>Build and price yours</h2>
+    <p>Pick your package and Ford trim and see the price, or call and talk it through. Every MAV starts with a conversation.</p>
+    <div class="cta-btns">
+      <a class="btn" href="build.html">Build and price</a>
+      <a class="btn ghost" href="tel:+17606912588">Call (760) 691-2588</a>
+    </div>
+    <p class="addr">MAV Conversions<br>855 N Broadway, Escondido, CA 92025<br><a href="media/brochure/MAV-Conversions-Brochure.pdf">Download this brochure as a PDF</a></p>
+  </div>
+</section>
+
+</body>
+</html>
