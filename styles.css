@@ -128,7 +128,13 @@ a { color: inherit; text-decoration: none; }
   max-width: none; margin: 0 auto; padding: 18px var(--gut);
   display: flex; align-items: center; justify-content: space-between; gap: 32px;
 }
-.nav-logo { display: flex; align-items: center; gap: 10px; }
+.nav-logo { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+/* With Financing added (Dec 2026) the full row -- 294px lock-up plus about
+   1000px of links -- needs ~1410px. Before, the logo was the only thing that
+   could give, and on a 1280 or 1366 laptop it was squeezed to a 10px sliver.
+   Now the logo never shrinks; between the drawer and 1440 the bar drops the
+   wordmark and keeps the badge, which still reads as MAV. */
+@media (min-width: 1201px) and (max-width: 1440px) { .nav-wordmark { display: none; } }
 .nav-badge { height: 62px; width: auto; transition: filter .3s ease; }
 .nav-wordmark { height: 26px; width: auto; transition: filter .3s ease; }
 /* The gap is small because each link now carries its own padding for the hover
@@ -892,12 +898,14 @@ html:not(.js) .hero-media img:first-child { opacity: 1; }
 }
 
 /* ---------- Mobile ---------- */
-/* The bar hands over to the drawer at 960, not 860. Seven items and two
+/* The bar hands over to the drawer at 1200 (was 960 until Financing made the
+   row ~100px longer: badge-only bar plus links needs ~1190px).
+   Originally: the bar hands over to the drawer at 960, not 860. Seven items and two
    buttons need about 905px of room; below that the desktop row kept its
    layout and simply ran off the right-hand edge, so on anything between 860
    and 905 -- a half-width laptop window, a tablet in landscape -- Start a
    Build was cut in half by the edge of the screen. */
-@media (max-width: 960px) {
+@media (max-width: 1200px) {
   .nav-links {
     position: fixed; inset: 0 0 auto 0; padding: 92px var(--gut) 34px;
     background: rgba(11,13,16,.97); backdrop-filter: blur(16px);
